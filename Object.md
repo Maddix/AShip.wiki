@@ -24,6 +24,8 @@ object(config) {
 };
 
 ```
+
+When the function above gets run, it returns a object that has two functions and a null key called 'context'. Feel free to structure your code any way you like. Your code doesn't have to look anything like mine, but you should end up with a object that supports both functions and a context.
 # Setup
 
 When Setup is called it gets passed a Canvas Context object. If you need anything to be run before update gets called put it here.
