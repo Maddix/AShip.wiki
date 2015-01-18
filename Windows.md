@@ -1,3 +1,16 @@
 # Windowing system
 
-(Stuff)
+
+## Functions
+
+- getWindowManager
+- getWindow
+- getWindowWidgetDrag
+- getWindowWidgetResize
+
+# WindowManager
+
+(Purpose)
+
+(subfunctions)
+- 
