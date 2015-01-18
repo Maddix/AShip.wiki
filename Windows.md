@@ -12,7 +12,7 @@ The file containing this code can be found [here](../../blob/master/easyServer/r
 
 The [getWindowManager](../../blob/master/easyServer/res/scripts/menu.js#L16-83) object manages windows.
 
-### getWindowmanager functions:
+### getWindowManager functions:
 - `setup(context)`
 - `addWindow(windowName, newWindow)`
 - `reorderWindow(windowName, id)`
