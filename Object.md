@@ -8,7 +8,8 @@ object(config) {
     var local = {
         context: null
     };
-    // This will copy everything from config into local, over-riding anything inside local
+    // This will copy everything from config into local;
+    // overriding anything inside local.
     easyFrame.base.newObject(config, local); 
 
     local.setup(context) {
