@@ -1,5 +1,5 @@
 # Windowing system
-The file containing this code can be found [here](../../blob/master/easyServer/res/scripts/menu.js)
+The file containing this code can be found [here](../blob/master/easyServer/res/scripts/menu.js)
 
 ## Functions
 
@@ -10,7 +10,7 @@ The file containing this code can be found [here](../../blob/master/easyServer/r
 
 ## WindowManager
 
-The [getWindowManager](../../blob/master/easyServer/res/scripts/menu.js#L16-83) object manages windows.
+The [getWindowManager](../blob/master/easyServer/res/scripts/menu.js#L16-83) object manages windows.
 
 ### getWindowManager functions:
 - `setup(context)`
