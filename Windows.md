@@ -1,5 +1,5 @@
 # Windowing system
-
+The file containing this code can be found [here](../../blob/master/easyServer/res/scripts/menu.js)
 
 ## Functions
 
@@ -8,18 +8,23 @@
 - getWindowWidgetDrag
 - getWindowWidgetResize
 
-# WindowManager
+## WindowManager
 
-The getWindowManager
+The [getWindowManager](../../blob/master/easyServer/res/scripts/menu.js#L16-83) object manages windows.
 
-(subfunctions)
-- 
+### getWindowmanager functions:
+- `setup(context)`
+- `addWindow(windowName, newWindow)`
+- `reorderWindow(windowName, id)`
+- `click(mousePos, LMB, RMB)`
+- `release(mousePos, LMB, RMB)`
+- `update()`
 
-# Window
+## Window
 
-The `getWindow` is designed to manage widgets.
+The [getWindow](../../blob/master/easyServer/res/scripts/menu.js#L85-248) object is designed to manage widgets.
 
-Windows functions:
+### getWindows functions:
 - `setup(context)`
 - `createBlock(blockName, config)`
 - `addWidgit(blockName, widget)`
