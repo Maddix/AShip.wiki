@@ -31,11 +31,18 @@ When Setup is called it gets passed a Canvas Context object. If you need anythin
 A normal setup function would look like this.
 
 ```javascript
-local.setup(context) {
+setup(context) {
     this.context = context;
-    // run anything else the function needs setup
+    // Run anything else the function needs setup
 };
 ``` 
 
 # Update
 
+When Update is called it gets passed a frame (Link frame to loop) object.
+
+```javascript
+update(frame) {
+    // Run and update code here
+};
+```
