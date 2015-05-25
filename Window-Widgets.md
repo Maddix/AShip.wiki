@@ -7,17 +7,17 @@ The widget object renders something. It doesn't manage its position or size
 (about click)
 
 ```javascript
-function click(mousePos, LMB, RMB) {
+if (input.keys["LMB"]) {
 
-};
+}
 ```
 
 ## Release
 
-(ablut release
+(about release)
 
 ```javascript
-function release(mousePos, LMB, RMB) {
+if (input.keys["LMB"] === false) {
 
 };
 
